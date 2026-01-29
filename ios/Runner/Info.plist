@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>$(DEVELOPMENT_LANGUAGE)</string>
+    <key>CFBundleDisplayName</key>
+    <string>Plantus</string>
+    <key>CFBundleExecutable</key>
+    <string>$(EXECUTABLE_NAME)</string>
+    <key>CFBundleIdentifier</key>
+    <string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>Plantus</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>$(FLUTTER_BUILD_NAME)</string>
+    <key>CFBundleSignature</key>
+    <string>????</string>
+    <key>CFBundleURLTypes</key>
+    <array>
+      <dict>
+        <key>CFBundleTypeRole</key>
+        <string>Editor</string>
+        <key>CFBundleURLSchemes</key>
+        <array>
+          <string>com.googleusercontent.apps.293762405649-t6hjlffj5oofs7r6p8qqgbp3ftqgukkb</string>
+        </array>
+      </dict>
+      <dict>
+        <key>CFBundleTypeRole</key>
+        <string>Editor</string>
+        <key>CFBundleURLName</key>
+        <string>plantus.com</string>
+        <key>CFBundleURLSchemes</key>
+        <array>
+          <string>plantus</string>
+        </array>
+      </dict>
+    </array>
+    <key>FlutterDeepLinkingEnabled</key>
+    <true/>
+    <key>CFBundleVersion</key>
+    <string>$(FLUTTER_BUILD_NUMBER)</string>
+    <key>LSRequiresIPhoneOS</key>
+    <true/>
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>In order to search nearby, this app requires access to your current location.</string>
+    <key>NSCameraUsageDescription</key>
+    <string>In order to take a picture or video, this app requires permission to access the camera.</string>
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>In order to upload data, this app requires permission to access the photo library.</string>
+    <key>PermissionGroupNotification</key>
+    <string>Plantus needs to send you timely reminders to water, fertilize, and care for your plants at the right time to keep them healthy.</string>
+    <key>NSCalendarsUsageDescription</key>
+    <string>Plantus would like to add plant care reminders to your calendar so you never miss watering, fertilizing, or caring for your plants.</string>
+    <!-- Start of Notification Permission -->
+    <key>NSUserNotificationsUsageDescription</key>
+    <string>Herbely needs to send you timely reminders to water, fertilize, and care for your plants at the right time to keep them healthy.</string>
+    <!-- End of Notification Permission -->
+    <!-- Start of Calendar Permission -->
+    <key>NSCalendarsUsageDescription</key>
+    <string>Herbely would like to add plant care reminders to your calendar so you never miss watering, fertilizing, or caring for your plants.</string>
+    <!-- End of Calendar Permission -->
+    <!-- Start of Camera Permission -->
+    <key>NSCameraUsageDescription</key>
+    <string>Herbely needs camera access to help you identify plants and diagnose plant health issues.</string>
+    <!-- End of Camera Permission -->
+    <!-- Start of Photo Library Permission -->
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>Herbely needs access to your photos to save plant images and create a visual garden journal.</string>
+    <!-- End of Photo Library Permission -->
+    <!-- Start of Photo Library Add Permission -->
+    <key>NSPhotoLibraryAddUsageDescription</key>
+    <string>Herbely needs permission to save plant photos to your photo library.</string>
+    <!-- End of Photo Library Add Permission -->
+    <!-- Start of Location Permission -->
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>Herbely uses your location to provide weather information and find nearby plant nurseries.</string>
+    <!-- End of Location Permission -->
+    <!-- Start of Location Always Permission -->
+    <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+    <string>Herbely uses your location to provide weather-based plant care reminders even when the app is closed.</string>
+    <!-- End of Location Always Permission -->
+    <!-- Start of Background Modes -->
+    <key>UIBackgroundModes</key>
+    <array>
+      <string>fetch</string>
+      <string>remote-notification</string>
+      <string>processing</string>
+    </array>
+    <!-- End of Background Modes -->
+    <!-- Start of Background Task Scheduler -->
+    <key>BGTaskSchedulerPermittedIdentifiers</key>
+    <array>
+      <string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+    </array>
+    <!-- End of Background Task Scheduler -->
+    <key>UILaunchStoryboardName</key>
+    <string>LaunchScreen</string>
+    <key>UIMainStoryboardFile</key>
+    <string>Main</string>
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+      <string>UIInterfaceOrientationPortrait</string>
+      <string>UIInterfaceOrientationLandscapeLeft</string>
+      <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+    <key>UISupportedInterfaceOrientations~ipad</key>
+    <array>
+      <string>UIInterfaceOrientationPortrait</string>
+      <string>UIInterfaceOrientationPortraitUpsideDown</string>
+      <string>UIInterfaceOrientationLandscapeLeft</string>
+      <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+    <key>UIViewControllerBasedStatusBarAppearance</key>
+    <false/>
+  </dict>
+</plist>
